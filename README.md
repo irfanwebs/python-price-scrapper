@@ -17,7 +17,7 @@ Scrapes product data from multiple sources, extracts pricing information, and pe
 
 ```bash
 # Clone and setup
-git clone [your-repo-url]
+git clone git@github.com:irfanwebs/python-price-scrapper.git
 cd shopgrok-scraper-demo
 python3 -m venv venv
 source venv/bin/activate
