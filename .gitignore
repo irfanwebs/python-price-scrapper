@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Python
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Scrapy
+.scrapy/
+*.log
+
+# OS
+.DS_Store
+.idea/
+.vscode/
+
+# Others
+*.egg-info/
+dist/
+build/
